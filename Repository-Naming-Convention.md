@@ -1,5 +1,3 @@
-# ✍️ Repository Naming Convention
-
 In order to keep our GitHub organisation maintainable, readable and usable by all engineers at the club, we use a strict structure on repository naming.
 
 This is as follows:
