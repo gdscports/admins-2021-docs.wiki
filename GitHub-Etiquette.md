@@ -5,9 +5,7 @@ In order to keep our GitHub organisation maintainable, readable and usable by al
 This is as follows:
 
 ```
-<team>-<cur-academic-year>-<repository-name>-<project-code>
-   |            |                  |           |
-   |            |                  |           └─⫸ An unique, capitalized, 4 letter code representing your project.
+<team>-<cur-academic-year>-<repository-name>
    |            |                  |
    |            |                  └─⫸ A short description of your repository, optionally separated by hyphens (-).
    |            |
@@ -35,7 +33,3 @@ Good examples:
 Bad examples:
 - `module`
 - `web`
-
-**Project Code**
-
-A unique, capitalized, 4 letter code representing your project. This will allow us to relate your repository to any cloud resources that you may be using as a part of your project.
